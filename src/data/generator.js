@@ -10,5 +10,7 @@ export function generateNickname(category) {
       break;
   }
   const random = name[Math.floor(Math.random() * name.length)];
-  return random + Math.floor(Math.random() * 100);
+  const randomPhrase = name[random] || random;
+  return randomPhrase;
+
 }
